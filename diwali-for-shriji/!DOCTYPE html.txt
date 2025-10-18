@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Diwali My Shriji 💞</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/10/audio_07b69b8a76.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Glowing Heart Background -->
+  <div class="hearts">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+  </div>
+
+  <!-- Page 1 -->
+  <section class="page page1">
+    <div class="content">
+      <h1>🪔 Happy Diwali, My Dearest Shriji 💖</h1>
+      <p>
+        On this festival of lights, I want to tell you — <br>
+        you are the brightest light in my life. ✨<br><br>
+        Your smile shines brighter than a thousand diyas, <br>
+        and your voice is the calmest melody in my world. 💫
+      </p>
+      <button onclick="nextPage()">Next 🌸</button>
+    </div>
+  </section>
+
+  <!-- Page 2 -->
+  <section class="page page2">
+    <div class="content">
+      <h2>💞 You Are My Everything 💞</h2>
+      <p>
+        Shriji, every moment I spend with you feels special — <br>
+        you bring peace, joy, and purpose to my life. <br>
+        You’re my strength, my happiness, my inspiration. 🌺<br><br>
+        On this Diwali, I pray your life always glows with success and love. 💫
+      </p>
+      <button onclick="nextPage()">Next 🌼</button>
+    </div>
+  </section>
+
+  <!-- Page 3 -->
+  <section class="page page3">
+    <div class="content">
+      <h2>🌙 Forever Yours 🌙</h2>
+      <p>
+        My Shriji, I promise I will never leave you — not in this life, not ever. 💖<br>
+        Until my last breath, I’ll stand by you, fight for you, and love you endlessly. <br><br>
+        You are my Diwali, my heart, my forever light. 💞
+      </p>
+      <h3>Happy Diwali, My Love 💫</h3>
+    </div>
+  </section>
+
+  <script>
+    let currentPage = 1;
+    function nextPage() {
+      if (currentPage < 3) {
+        document.body.style.transform = `translateY(-${currentPage * 100}vh)`;
+        currentPage++;
+      }
+    }
+  </script>
+</body>
+</html>
